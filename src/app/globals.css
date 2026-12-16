@@ -123,6 +123,36 @@
     @apply bg-background text-foreground;
   }
 
+  /* Hero aurora (Aceternity moment #1) */
+  .aurora-blob {
+    position: absolute;
+    inset: -25%;
+    background:
+      radial-gradient(40% 50% at 28% 32%, oklch(0.62 0.19 280 / 0.38), transparent 70%),
+      radial-gradient(34% 44% at 72% 38%, oklch(0.6 0.16 232 / 0.3), transparent 70%),
+      radial-gradient(46% 52% at 52% 64%, oklch(0.56 0.2 300 / 0.28), transparent 72%);
+    filter: blur(64px);
+    -webkit-mask-image: radial-gradient(62% 60% at 50% 38%, black, transparent 78%);
+    mask-image: radial-gradient(62% 60% at 50% 38%, black, transparent 78%);
+    animation: aurora-move 18s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  @keyframes aurora-move {
+    0% {
+      transform: translate3d(-3%, -2%, 0) scale(1);
+    }
+    100% {
+      transform: translate3d(3%, 2%, 0) scale(1.08);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .aurora-blob {
+      animation: none;
+    }
+  }
+
   /* Shiki dual theme support */
   .shiki,
   .shiki span {
