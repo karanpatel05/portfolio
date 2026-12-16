@@ -1,5 +1,6 @@
 import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
+import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
 import { DATA } from "@/data/resume";
 
 const BLUR_FADE_DELAY = 0.04;
@@ -38,17 +39,25 @@ export default function ProjectsSection() {
                             delay={BLUR_FADE_DELAY * 12 + id * 0.05}
                             className="h-full"
                         >
-                            <ProjectCard
-                                href={project.href}
-                                key={project.title}
-                                title={project.title}
-                                description={project.description}
-                                dates={project.dates}
-                                tags={project.technologies}
-                                image={project.image}
-                                video={project.video}
-                                links={project.links}
-                            />
+                            <CardContainer
+                                className="w-full h-full"
+                                containerClassName="w-full h-full block p-0"
+                            >
+                                <CardBody className="w-full h-full">
+                                    <CardItem translateZ={40} className="w-full h-full">
+                                        <ProjectCard
+                                            href={project.href}
+                                            title={project.title}
+                                            description={project.description}
+                                            dates={project.dates}
+                                            tags={project.technologies}
+                                            image={project.image}
+                                            video={project.video}
+                                            links={project.links}
+                                        />
+                                    </CardItem>
+                                </CardBody>
+                            </CardContainer>
                         </BlurFade>
                     ))}
                 </div>

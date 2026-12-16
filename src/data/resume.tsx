@@ -160,7 +160,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
+      image: "/trading-dashboard.png",
       video: "",
     },
     {
@@ -190,7 +190,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/papertack.jpg",
       video: "",
     },
   ],
