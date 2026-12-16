@@ -7,6 +7,7 @@ import Link from "next/link";
 import Markdown from "react-markdown";
 import ContactSection from "@/components/section/contact-section";
 import { HeroAurora } from "@/components/ui/aurora-background";
+import { TracingBeam } from "@/components/ui/tracing-beam";
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
 import { ArrowUpRight } from "lucide-react";
@@ -56,7 +57,9 @@ export default function Page() {
           </BlurFade>
         </div>
       </section>
-      <section id="work">
+      <TracingBeam>
+        <div className="flex flex-col gap-14">
+          <section id="work">
         <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
             <h2 className="text-xl font-bold">Work Experience</h2>
@@ -113,7 +116,9 @@ export default function Page() {
             ))}
           </div>
         </div>
-      </section>
+          </section>
+        </div>
+      </TracingBeam>
       <section id="skills">
         <div className="flex min-h-0 flex-col gap-y-4">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
