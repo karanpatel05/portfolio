@@ -22,7 +22,7 @@ export const DATA = {
   description:
     "Early-career software engineer building full-stack web and native apps.",
   summary:
-    "I'm a software engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, three years in technical support sharpened my troubleshooting, root-cause analysis and clear communication.",
+    "I'm a software engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, three years in technical support sharpened my troubleshooting, root-cause analysis and clear communication.",
   avatarUrl: "",
   skills: [
     { name: "JavaScript" },
@@ -49,7 +49,7 @@ export const DATA = {
     { name: "Docker", icon: Docker },
     { name: "Linux" },
     { name: "Claude Code" },
-  ] as Skill[],
+  ] satisfies Skill[],
   navbar: [{ href: "/", icon: HomeIcon, label: "Home" }],
   contact: {
     email: "karantimba551@gmail.com",
@@ -176,7 +176,6 @@ export const DATA = {
         "iOS / iPadOS / macOS",
         "SQLite",
         "Swift Testing",
-        "StoreKit 2",
       ],
       links: [
         {

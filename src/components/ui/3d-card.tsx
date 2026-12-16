@@ -20,6 +20,13 @@ function prefersReducedMotion() {
   );
 }
 
+function isFinePointer() {
+  return (
+    typeof window !== "undefined" &&
+    window.matchMedia("(pointer: fine)").matches
+  );
+}
+
 export const CardContainer = ({
   children,
   className,
@@ -33,7 +40,8 @@ export const CardContainer = ({
   const [isMouseEntered, setIsMouseEntered] = useState(false);
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (!containerRef.current || prefersReducedMotion()) return;
+    if (!containerRef.current || prefersReducedMotion() || !isFinePointer())
+      return;
     const { left, top, width, height } =
       containerRef.current.getBoundingClientRect();
     const x = (e.clientX - left - width / 2) / 28;
@@ -41,7 +49,9 @@ export const CardContainer = ({
     containerRef.current.style.transform = `rotateY(${x}deg) rotateX(${-y}deg)`;
   };
 
-  const handleMouseEnter = () => setIsMouseEntered(true);
+  const handleMouseEnter = () => {
+    if (isFinePointer()) setIsMouseEntered(true);
+  };
 
   const handleMouseLeave = () => {
     if (!containerRef.current) return;
