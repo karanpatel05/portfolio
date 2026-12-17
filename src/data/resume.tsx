@@ -23,7 +23,7 @@ export const DATA = {
     "Early-career software engineer building full-stack web and native apps.",
   summary:
     "I'm a software engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, three years in technical support sharpened my troubleshooting, root-cause analysis and clear communication.",
-  avatarUrl: "",
+  avatarUrl: "/avatar.jpg",
   skills: [
     { name: "JavaScript" },
     { name: "Python", icon: Python },
@@ -82,7 +82,7 @@ export const DATA = {
       badges: [],
       location: "Dartmouth, NS",
       title: "Technical Support Analyst",
-      logoUrl: "",
+      logoUrl: "/logos/concentrix.png",
       start: "May 2022",
       end: "Jul 2025",
       description:
@@ -94,7 +94,7 @@ export const DATA = {
       badges: [],
       location: "Charlottetown, PE",
       title: "Software Tester (Contract)",
-      logoUrl: "",
+      logoUrl: "/logos/upei.png",
       start: "Sep 2022",
       end: "May 2023",
       description:
@@ -106,7 +106,7 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Software Developer (Internship)",
-      logoUrl: "",
+      logoUrl: "/logos/upwork.svg",
       start: "May 2022",
       end: "Aug 2022",
       description:
@@ -118,7 +118,7 @@ export const DATA = {
       badges: [],
       location: "Charlottetown, PE",
       title: "Student Grader",
-      logoUrl: "",
+      logoUrl: "/logos/upei.png",
       start: "2022",
       end: "2022",
       description:
@@ -130,7 +130,7 @@ export const DATA = {
       school: "University of Prince Edward Island",
       href: "https://www.upei.ca",
       degree: "B.Sc. in Computer Science",
-      logoUrl: "",
+      logoUrl: "/logos/upei.png",
       start: "2020",
       end: "2023",
     },
