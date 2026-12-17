@@ -1,47 +1,40 @@
-<div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
-</div>
+# Karankumar Patel — Portfolio
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+My personal portfolio and résumé website — a one-page site showcasing who I am, my work experience, and the projects I've built.
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+> **Live:** _add your deployed URL here_ · **GitHub:** [@karanpatel05](https://github.com/karanpatel05) · **LinkedIn:** [karan-patel-670846190](https://www.linkedin.com/in/karan-patel-670846190)
 
-# Features
+## About me
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+I'm an early-career software engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and use AI coding agents to implement and debug — then review and verify every change myself.
 
-# Getting Started Locally
+## Featured projects
 
-1. Clone this repository to your local machine:
+- **[Automated Trading System](https://github.com/karanpatel05/Tradding-system)** — a multi-strategy automated options-trading platform. Alpaca paper-order routing (paper-locked in code) with Tastytrade market data, an async live engine with a real kill switch, a minute-bar backtester, and an operator dashboard. FastAPI + async SQLAlchemy backend, React + Vite + Recharts frontend, Docker Compose.
+- **[PaperTack](https://github.com/karanpatel05/Papertack)** — a native document scanner, notebook and PDF workspace for iPhone, iPad and Mac. Swift 6 / SwiftUI, modular Swift packages, on-device OCR (EN/FR/ES), covered by Swift Testing and Simulator UI tests.
 
-   ```bash
-   git clone https://github.com/dillionverma/portfolio
-   ```
+## Built with
 
-2. Move to the cloned directory
+- **Next.js 16** (App Router), **React 19**, **TypeScript**
+- **Tailwind CSS v4**, **shadcn/ui**, **Magic UI** (layout), **Aceternity UI** (aurora hero, 3D-tilt cards, tracing-beam timeline)
+- **motion** for animation · dark-first theme with a light/dark toggle
+- Deployed on **Vercel**
 
-   ```bash
-   cd portfolio
-   ```
+## Run locally
 
-3. Install dependencies:
+```bash
+git clone https://github.com/karanpatel05/portfolio
+cd portfolio
+pnpm install
+pnpm dev
+```
 
-   ```bash
-   pnpm install
-   ```
+Open [http://localhost:3000](http://localhost:3000). All content lives in a single file — [`src/data/resume.tsx`](./src/data/resume.tsx) — so updating the site means editing that one file.
 
-4. Start the local Server:
+## Credits
 
-   ```bash
-   pnpm dev
-   ```
+Layout based on the open-source [magicuidesign/portfolio](https://github.com/magicuidesign/portfolio) template (MIT), with [Aceternity UI](https://ui.aceternity.com/) components layered on top.
 
-5. Open the [Config file](./src/data/resume.tsx) and make changes
+## License
 
-# License
-
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+[MIT](./LICENSE)
