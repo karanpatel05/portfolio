@@ -235,7 +235,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
+      image: "/multi-agent.png",
       video: "",
     },
     {
@@ -253,7 +253,7 @@ export const DATA = {
         "Claude API",
       ],
       links: [],
-      image: "",
+      image: "/additional-ai.svg",
       video: "",
     },
   ],
