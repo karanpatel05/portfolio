@@ -20,15 +20,18 @@ export const DATA = {
   location: "Houston, TX",
   locationLink: "https://www.google.com/maps/place/houston",
   description:
-    "Early-career software engineer building full-stack web and native apps.",
+    "AI engineer building agentic systems, full-stack web and native apps.",
   summary:
-    "I'm a software engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, three years in technical support sharpened my troubleshooting, root-cause analysis and clear communication.",
+    "I'm an AI engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, more than four years in technical support sharpened my troubleshooting, root-cause analysis and clear communication.",
   avatarUrl: "/avatar.jpg",
   skills: [
     { name: "JavaScript" },
     { name: "Python", icon: Python },
     { name: "React", icon: ReactLight },
     { name: "SQL" },
+    { name: "pandas" },
+    { name: "NumPy" },
+    { name: "scikit-learn" },
     { name: "Swift" },
     { name: "Java", icon: Java },
     { name: "C#", icon: Csharp },
@@ -47,8 +50,12 @@ export const DATA = {
     { name: "XCUITest" },
     { name: "Git & GitHub" },
     { name: "Docker", icon: Docker },
+    { name: "DigitalOcean" },
     { name: "Linux" },
     { name: "Claude Code" },
+    { name: "Claude API" },
+    { name: "LangChain" },
+    { name: "MCP" },
   ] satisfies Skill[],
   navbar: [{ href: "/", icon: HomeIcon, label: "Home" }],
   contact: {
@@ -84,7 +91,7 @@ export const DATA = {
       title: "Technical Support Analyst",
       logoUrl: "/logos/concentrix.png",
       start: "May 2022",
-      end: "Jul 2025",
+      end: "Nov 2026",
       description:
         "Diagnosed and resolved hardware, software and networking issues and performed root-cause analysis on unstructured problems under SLA-driven targets. Documented every case accurately, consistently met contractual KPIs, served as a go-to resource and contributed to process improvements.",
     },
@@ -104,7 +111,7 @@ export const DATA = {
       company: "Upwork (Client Contract)",
       href: "https://www.upwork.com",
       badges: [],
-      location: "Remote",
+      location: "Vancouver, BC (Hybrid)",
       title: "Software Developer (Internship)",
       logoUrl: "/logos/upwork.svg",
       start: "May 2022",
@@ -142,7 +149,7 @@ export const DATA = {
       dates: "2024 - Present",
       active: true,
       description:
-        "A multi-strategy automated **options-trading** platform. Orders route to an **Alpaca paper account** (paper-locked in code) while **Tastytrade** provides market data only. Built an async live engine with a real, idempotent **kill switch**, intraday strategies (XSP 0DTE iron fly, QQQ first-hour credit spread), a minute-bar **backtester**, and an operator dashboard with a real-time feed.",
+        "A multi-strategy automated **options-trading** platform. Orders route to an **Alpaca paper account** (paper-locked in code) while **Tastytrade** provides market data only. Built an async live engine with a real, idempotent **kill switch**, intraday strategies (XSP 0DTE iron fly, QQQ first-hour credit spread), a minute-bar **backtester**, and an operator dashboard with a real-time feed. Deployed on **DigitalOcean** with Docker Compose and Caddy.",
       technologies: [
         "Python",
         "FastAPI",
@@ -152,6 +159,7 @@ export const DATA = {
         "Recharts",
         "PostgreSQL",
         "Docker",
+        "DigitalOcean",
       ],
       links: [
         {
@@ -169,7 +177,7 @@ export const DATA = {
       dates: "2025 - Present",
       active: true,
       description:
-        "A native **document scanner, notebook and PDF workspace** for iPhone, iPad and Mac — currently in active development. Swift 6 / SwiftUI with code shared across platforms, built as modular Swift packages with no third-party runtime dependencies. Features scanning, on-device **OCR** (English, French, Spanish), notebooks with Apple Pencil, markup and fill-and-sign, and PDF editing with multiple export formats. Covered by Swift Testing unit tests and Simulator UI tests.",
+        "A native **document scanner, notebook and PDF workspace** for iPhone, iPad and Mac — currently in active development. Swift 6 / SwiftUI with code shared across platforms, built as modular Swift packages with no third-party runtime dependencies. Features scanning, on-device **OCR** (English, French, Spanish), notebooks with Apple Pencil, markup and fill-and-sign, and PDF editing with multiple export formats. Covered by Swift Testing unit tests and Simulator UI tests. I also built a five-agent Claude Code workflow (planner, writer, maker, checker, publisher) that drafts its marketing posts with a fact check and human approval before publishing.",
       technologies: [
         "Swift 6",
         "SwiftUI",
@@ -190,6 +198,31 @@ export const DATA = {
         },
       ],
       image: "/papertack.jpg",
+      video: "",
+    },
+    {
+      title: "Multi-Agent Research System",
+      href: "https://github.com/karanpatel05/multi-agent-research-system",
+      dates: "2026 - Present",
+      active: true,
+      description:
+        "A multi-agent system that turns a research question into a cited report. **Search** and **reader** agents gather and read sources, a **writer** drafts the report, and a **critic** scores it and sends it back for up to two revisions. Built in Python with **LangChain** and the **Claude API**, Tavily for search, BeautifulSoup for extraction, and a Streamlit UI.",
+      technologies: [
+        "Python",
+        "LangChain",
+        "Claude API",
+        "Tavily",
+        "BeautifulSoup",
+        "Streamlit",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/karanpatel05/multi-agent-research-system",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
       video: "",
     },
   ],
