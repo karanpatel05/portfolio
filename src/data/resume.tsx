@@ -16,7 +16,7 @@ type Skill = {
 export const DATA = {
   name: "Karankumar Patel",
   initials: "KP",
-  url: "https://karankumar-patel.vercel.app",
+  url: "https://portfolio-karan-57c3.vercel.app",
   location: "Houston, TX",
   locationLink: "https://www.google.com/maps/place/houston",
   description:

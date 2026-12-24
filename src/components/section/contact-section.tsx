@@ -24,7 +24,7 @@ export default function ContactSection() {
           Get in Touch
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Open to early-career software engineering roles. The fastest way to
+          Open to AI and software engineering roles. The fastest way to
           reach me is email — I&apos;ll get back to you whenever I can.
         </p>
         <Link
