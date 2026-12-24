@@ -162,7 +162,7 @@ export const DATA = {
       dates: "2024 - Present",
       active: true,
       description:
-        "A multi-strategy automated **options-trading** platform. Orders route to an **Alpaca paper account** (paper-locked in code) while **Tastytrade** provides market data only. Built an async live engine with a real, idempotent **kill switch**, intraday strategies (XSP 0DTE iron fly, QQQ first-hour credit spread), a minute-bar **backtester**, and an operator dashboard with a real-time feed. Deployed on **DigitalOcean** with Docker Compose and Caddy.",
+        "A multi-strategy automated **options-trading desk** that places **live, real-money** orders through Alpaca, with market data over **Tastytrade DXLink**. Built an async live engine with a real, idempotent **kill switch**, intraday strategies (XSP 0DTE iron fly, QQQ first-hour credit spread held to expiry), **NYSE-calendar backtesting**, and an operator **dashboard** (Overview, Positions, Strategies, Journal) with authentication and a read-only monitor token. Deployed on **DigitalOcean** with Docker Compose and Caddy.",
       technologies: [
         "Python",
         "FastAPI",
