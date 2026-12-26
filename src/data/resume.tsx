@@ -22,7 +22,7 @@ export const DATA = {
   description:
     "AI engineer building agentic systems, full-stack web and native apps.",
   summary:
-    "I'm an AI engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, more than four years in technical support sharpened my troubleshooting, root-cause analysis and clear communication.",
+    "I'm an AI engineer and Computer Science graduate (University of Prince Edward Island) based in Houston, TX. I build and ship full-stack web apps in Python, JavaScript/React and SQL, and build native apps in Swift. I work in version-controlled codebases, write automated tests, and [drive AI coding agents](/#projects) to implement and debug — then review and verify every change myself. Before engineering, more than four years in technical support sharpened my troubleshooting, root-cause analysis and clear communication. Seeking an AI engineering role building LLM-powered and agentic systems, backed by hands-on projects in multi-agent orchestration, RAG, and full-stack delivery.",
   avatarUrl: "/avatar.jpg",
   skills: [
     { name: "JavaScript" },
@@ -48,6 +48,7 @@ export const DATA = {
     { name: "CSS" },
     { name: "PostgreSQL", icon: Postgresql },
     { name: "SQLite" },
+    { name: "Microsoft Access" },
     { name: "pytest" },
     { name: "Swift Testing" },
     { name: "XCUITest" },
@@ -60,6 +61,9 @@ export const DATA = {
     { name: "Vercel" },
     { name: "Linux" },
     { name: "OAuth" },
+    { name: "Agile / Scrum" },
+    { name: "Jira" },
+    { name: "Microsoft 365 Copilot" },
     { name: "Claude Code" },
     { name: "Claude API" },
     { name: "LangChain" },
